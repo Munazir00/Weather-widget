@@ -10,7 +10,7 @@ export default function SearchBox({ updateInfo }) {
   const API_URL =
     "https://api.openweathermap.org/data/2.5/weather";
 
-  const API_KEY = "c4037a44af0f27ca7633efbad4bc5746";
+  const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
   const getWeatherInfo = async () => {
     const response = await fetch(
